@@ -1,0 +1,5 @@
+location            = "eastus"
+resource_group_name = "rg-tf-windows-vm"
+vm_name             = "tf-windows-vm"
+admin_username      = "azureadmin"
+admin_password      = "P@ssw0rd1234!"
